@@ -1,0 +1,7 @@
+# pnpm 11 将项目级配置保存在此文件。
+# 依赖内容仓库放在临时目录，且脚本运行前不隐式重装依赖。
+storeDir: work/pnpm-store
+verifyDepsBeforeRun: false
+
+minimumReleaseAgeExclude:
+  - lucide-react@1.93.0
